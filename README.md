@@ -54,7 +54,7 @@ La base de datos (`pyme_finanzas.duckdb`) está estructurada en tres tablas rela
 
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/A-F-ops/Analisis-pyme-finanzas-duckdb
    ```
 2. Instala las dependencias necesarias:
    ```bash
